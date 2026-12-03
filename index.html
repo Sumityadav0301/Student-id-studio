@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student ID Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Student ID Studio</h1>
+    <p>Create your professional student identity card</p>
+  </header>
+
+  <main class="container">
+    <section class="form-section">
+      <h2>Enter Student Details</h2>
+
+      <form id="idForm">
+        <label>Student Name</label>
+        <input id="name" type="text" placeholder="Enter full name" required>
+
+        <label>Roll Number</label>
+        <input id="roll" type="text" placeholder="Enter roll number" required>
+
+        <label>College / University</label>
+        <input id="college" type="text" placeholder="College name" required>
+
+        <label>Course</label>
+        <input id="course" type="text" placeholder="e.g. B.Tech CSE" required>
+
+        <label>Valid Until</label>
+        <input id="valid" type="text" placeholder="e.g. 2028" required>
+
+        <label>Upload Student Photo</label>
+        <input id="photoInput" type="file" accept="image/*">
+
+        <button type="submit">Generate ID Card</button>
+      </form>
+    </section>
+
+    <section class="preview-section">
+      <h2>Your ID Card Preview</h2>
+
+      <div class="id-card" id="idCard">
+        <div class="card-header">
+          <h2>STUDENT IDENTITY CARD</h2>
+          <p id="collegePreview">YOUR COLLEGE NAME</p>
+        </div>
+
+        <div class="card-content">
+          <img id="photoPreview"
+               src="https://placehold.co/120x140?text=PHOTO"
+               alt="Student photo">
+
+          <div class="details">
+            <h2 id="namePreview">Student Name</h2>
+            <p><b>Roll No:</b> <span id="rollPreview">000000</span></p>
+            <p><b>Course:</b> <span id="coursePreview">B.Tech CSE</span></p>
+            <p><b>Valid Until:</b> <span id="validPreview">2028</span></p>
+          </div>
+        </div>
+
+        <div class="card-footer">
+          <span>AUTHORIZED STUDENT</span>
+          <span>STUDENT ID</span>
+        </div>
+      </div>
+
+      <button type="button" id="printBtn" class="print-btn">
+        Print / Save as PDF
+      </button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ using HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
